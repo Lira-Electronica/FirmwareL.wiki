@@ -19,4 +19,7 @@ Los pines utilizados del DEMOQE128 fueron:
    1. **PTA2** - Sensor de barrera de Sonidos Naturales.
    2. **PTA3** - Sensor de barrera de Sonidos Sostenidos.
    3. **PTD2** - Sensor Efecto Hall.
-
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)

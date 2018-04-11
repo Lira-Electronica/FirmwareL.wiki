@@ -1,0 +1,4 @@
+El proyecto fue elaborado principalmente utilizando el programa CodeWarrior V10.6 en conjunto con la herramienta Processor Expert, sin la necesidad de interfaces extra o interconexiones con software alterno. El lenguaje de programación usado corresponde a Lenguaje C.
+
+En https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial[Código Implementado] se encuentra el proyecto con todos los archivos necesarios para su revisión, simulación y replicación. Si bien se pueden hallar diversos archivos correspondientes a la programación de las funciones llamadas, los documentos de interés se encuentran en https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial/Sources[Sources], los cuales refieren a los archivos principal y de manejo de excepciones respectivamente. 
+

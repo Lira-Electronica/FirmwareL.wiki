@@ -6,11 +6,11 @@ En https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial
 
 El protocolo de comunicación implementado, se basa en 3 tramas.
 
-0xFN- Encabezado, para reconocer cuando comienza la comunicación.
+. 0xFN- Encabezado, para reconocer cuando comienza la comunicación.
 
-0D_1 D_2 A_1 A_1 A_1 A_1 A_1  0A_1 A_1 A_1 A_1 A_1 A_1 A_1- Canal 1
+. 0D_1 D_2 A_1 A_1 A_1 A_1 A_1  0A_1 A_1 A_1 A_1 A_1 A_1 A_1- Canal 1
 
-0D_3 D_4 A_2 A_2 A_2 A_2 A_2  0A_2 A_2 A_2 A_2 A_2 A_2 A_2- Canal 2
+. 0D_3 D_4 A_2 A_2 A_2 A_2 A_2  0A_2 A_2 A_2 A_2 A_2 A_2 A_2- Canal 2
 
 Donde,
 

@@ -1,0 +1,1 @@
+ En esta sección se describirán las características utilizadas del Microcontrolador de Freescale DEMOQE128

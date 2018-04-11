@@ -23,6 +23,12 @@ N: Número de canales a utilizar.
 Dx: Sensor Digital. Se utilizaron 3 sensores digitales.
 
 Ax: Sensor Analógico. Se usaron 4 sensores analógicos.
+
+Inicialmente, se realizó un shift a la derecha de 4 bits, ese valor obtenido se asigna a una posición A. Luego se tomaron los 8 bits menos significativos y se guardaron en C. A partir del valor de A, se desplazó 7 bits a la derecha para obtener los 8 bits restantes y se almacenaron en B, se tomaron los 8 bits menos significativos de B y se guardaron en B, reescribiendo este valor. Si se activa un sensor digital se guarda un 1 en la posición _'B **or** 0x40'_ o _'B **or** 0x20'_, y si no, se deja el valor como estaba.
+
+Luego esos 9 bytes obtenidos se guardan en un arreglo y así se obtienen las 9 tramas de la comunicación serial.
+
+
 ##
 ##
 ##

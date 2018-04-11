@@ -8,5 +8,15 @@ _**Figura 1: Microcontrolador DEMOQE**_
 
 _**Figura 2: Arreglo de pines del DEMOQE128**_
 
-Para los sensores analógicos se utilizaron los pines PTA0, PTA1, PTA6 Y PTA7.
-Para los sensores digitales se usaron los pines 
+Los pines utilizados del DEMOQE128 fueron:
+* Vss, que se conecta a tierra.
+* Para los sensores analógicos se utilizaron los pines:
+   1. **PTA0** - Sensor Infrarrojo tipo Sharp de Sonidos Naturales.
+   2. **PTA1** - Sensor Infrarrojo tipo Sharp de Sonidos Sostenidos.
+   3. **PTA6** - Eje X acelerómetro de 2 ejes.
+   4. **PTA7** - Eje Y acelerómetro de 2 ejes.
+* Para los sensores digitales se usaron los pines.
+   1. **PTA2** - Sensor de barrera de Sonidos Naturales.
+   2. **PTA3** - Sensor de barrera de Sonidos Sostenidos.
+   3. **PTD2** - Sensor Efecto Hall.
+

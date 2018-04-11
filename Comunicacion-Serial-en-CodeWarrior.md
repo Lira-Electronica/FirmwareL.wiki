@@ -23,5 +23,7 @@ N: Número de canales a utilizar.
 Dx: Sensor Digital. Se utilizaron 3 sensores digitales.
 
 Ax: Sensor Analógico. Se usaron 4 sensores analógicos.
-
-
+##
+##
+##
+[Regresar a la página anterior](https://github.com/Lira-Electronica/Inicio/wiki)

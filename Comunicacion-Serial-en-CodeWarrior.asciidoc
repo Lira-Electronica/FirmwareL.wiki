@@ -1,4 +1,23 @@
 El proyecto fue elaborado principalmente utilizando el programa CodeWarrior V10.6 en conjunto con la herramienta Processor Expert, sin la necesidad de interfaces extra o interconexiones con software alterno. El lenguaje de programación usado corresponde a Lenguaje C.
 
-En https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial[Código Implementado] se encuentra el proyecto con todos los archivos necesarios para su revisión, simulación y replicación. Si bien se pueden hallar diversos archivos correspondientes a la programación de las funciones llamadas, los documentos de interés se encuentran en https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial/Sources[Sources], los cuales refieren a los archivos principal y de manejo de excepciones respectivamente. 
+En https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial[Código Implementado] se encuentra el proyecto con todos los archivos necesarios para su revisión, simulación y replicación. Si bien se pueden hallar diversos archivos correspondientes a la programación de las funciones llamadas, los documentos de interés se encuentran en https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial/Sources[Sources], los cuales refieren a los archivos principales y de manejo de excepciones respectivamente.
+
+***
+
+El protocolo de comunicación implementado, se basa en 3 tramas.
+
+0xFN- Encabezado, para reconocer cuando comienza la comunicación.
+
+0D_1 D_2 A_1 A_1 A_1 A_1 A_1  0A_1 A_1 A_1 A_1 A_1 A_1 A_1- Canal 1
+
+0D_3 D_4 A_2 A_2 A_2 A_2 A_2  0A_2 A_2 A_2 A_2 A_2 A_2 A_2- Canal 2
+
+Donde,
+
+N: Número de canales a utilizar.
+
+Dx: Sensor Digital.
+
+Ax: Sensor Analógico.
+
 

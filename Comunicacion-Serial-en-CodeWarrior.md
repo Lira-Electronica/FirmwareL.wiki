@@ -2,6 +2,7 @@ El proyecto fue elaborado principalmente utilizando el programa CodeWarrior V10.
 
 En [Código Implementado](https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial) se encuentra el proyecto con todos los archivos necesarios para su revisión, simulación y replicación. Si bien se pueden hallar diversos archivos correspondientes a la programación de las funciones llamadas, los documentos de interés se encuentran en [Sources](https://github.com/Lira-Electronica/FirmwareL/tree/master/Comunicacion_Serial/Sources), los cuales refieren a los archivos principales y de manejo de excepciones respectivamente.
 
+## **Protocolo de comunicación**
 ***
 
 El protocolo de comunicación implementado, se basa en una trama de 9 bytes. El encabezado y los 4 canales

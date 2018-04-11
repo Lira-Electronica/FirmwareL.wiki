@@ -25,7 +25,7 @@ Dx: Sensor Digital. Se utilizaron 3 sensores digitales.
 
 Ax: Sensor Analógico. Se usaron 4 sensores analógicos.
 
-Inicialmente, se realizó un shift a la derecha de 4 bits, ese valor obtenido se asigna a una posición A. Luego se tomaron los 8 bits menos significativos y se guardaron en C. A partir del valor de A, se desplazó 7 bits a la derecha para obtener los 8 bits restantes y se almacenaron en B, se tomaron los 8 bits menos significativos de B y se guardaron en B, reescribiendo este valor. Si se activa un sensor digital se guarda un 1 en la posición _'B **or** 0x40'_ o _'B **or** 0x20'_, y si no, se deja el valor como estaba.
+Inicialmente, se realizó un shift a la derecha de 4 bits, ese valor obtenido se asigna a una posición _A_. Luego se tomaron los 8 bits menos significativos y se guardaron en _C_. A partir del valor de _A_, se desplazó 7 bits a la derecha para obtener los 8 bits restantes y se almacenaron en _B_, se tomaron los 8 bits menos significativos de _B_ y se guardaron en _B_, reescribiendo este valor. Si se activa un sensor digital se guarda un 1 en _B_, y si no, el valor  no se modifica.
 
 
 ``` C
